@@ -1,0 +1,10 @@
+bin/
+obj/
+
+.vscode/
+.idea/
+*.user
+*.userosscache
+*.sln.docstates
+
+appsettings.Development.json
